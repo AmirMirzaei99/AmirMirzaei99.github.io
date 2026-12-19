@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "ir.ronaki.panel",
+        "sha256_cert_fingerprints": ["A4:8A:03:F0:B4:7D:37:15:34:28:92:CB:17:73:7B:2C:D9:AC:2D:53:5A:03:AA:CD:A7:64:5B:9E:7F:6A:70:B1"]
+      }
+    }]
